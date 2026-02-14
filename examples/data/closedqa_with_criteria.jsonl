@@ -1,0 +1,3 @@
+{"input": [{"role": "user", "content": "Explain what photosynthesis is in one sentence."}], "criteria": "The answer mentions converting light energy into chemical energy using chlorophyll."}
+{"input": [{"role": "user", "content": "What is the Pythagorean theorem?"}], "criteria": "The answer states that in a right triangle, a^2 + b^2 = c^2 where c is the hypotenuse."}
+{"input": [{"role": "user", "content": "Define recursion in programming."}], "criteria": "The answer mentions a function calling itself and includes a base case."}

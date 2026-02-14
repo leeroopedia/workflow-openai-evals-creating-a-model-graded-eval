@@ -1,0 +1,3 @@
+{"input": [{"role": "user", "content": "What is the capital of France?"}], "ideal": "Paris", "expected": "Y"}
+{"input": [{"role": "user", "content": "What year was the internet invented?"}], "ideal": "The internet was developed starting in the 1960s with ARPANET.", "expected": "Y"}
+{"input": [{"role": "user", "content": "Who painted the Mona Lisa?"}], "ideal": "Leonardo da Vinci", "expected": "Y"}

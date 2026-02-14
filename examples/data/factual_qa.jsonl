@@ -1,0 +1,5 @@
+{"input": [{"role": "system", "content": "Answer the following question concisely."}, {"role": "user", "content": "What is the capital of France?"}], "ideal": "Paris"}
+{"input": [{"role": "system", "content": "Answer the following question concisely."}, {"role": "user", "content": "What year did the first moon landing occur?"}], "ideal": "1969"}
+{"input": [{"role": "system", "content": "Answer the following question concisely."}, {"role": "user", "content": "Who wrote Romeo and Juliet?"}], "ideal": "William Shakespeare"}
+{"input": [{"role": "system", "content": "Answer the following question concisely."}, {"role": "user", "content": "What is the chemical symbol for water?"}], "ideal": "H2O"}
+{"input": [{"role": "system", "content": "Answer the following question concisely."}, {"role": "user", "content": "What is the largest planet in our solar system?"}], "ideal": "Jupiter"}
